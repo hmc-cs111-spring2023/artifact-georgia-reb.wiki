@@ -37,6 +37,9 @@ Optional arguments:
 * hyperlink
   * Pass in a string containing the text for the hyperlink and a string containing the link.
   * `hyperlink: {text: "Creating a hyperlink here.", link: "https://www.google.com/",},`
+* space
+  * Pass in a number containing the amount of centimeters of space to be created.
+  * `space: 1`
 * copyright
   * TBD
 
