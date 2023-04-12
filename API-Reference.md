@@ -38,7 +38,7 @@ Optional arguments:
   * Pass in a string containing the text for the hyperlink and a string containing the link.
   * `hyperlink: {text: "Creating a hyperlink here.", link: "https://www.google.com/",},`
 * space
-  * Pass in a number containing the amount of centimeters of space to be created.
+  * Pass in a number (integer of float) containing the amount of centimeters of vertical white space to be created in the document.
   * `space: 1`
 * copyright
   * TBD
@@ -46,6 +46,19 @@ Optional arguments:
 ## Project Details
 
 Required arguments: materials, abbreviations
+* materials
+  * Must pass in a string containing the yarn information and crochet hook information. Optionally can include additional materials.
+  * `materials: {yarn: "Two balls of chunky yarn that are the same color.", hook: "5mm hook", other: "Polyester fiberfill, safety eyes."},`
+  * The hook parameter can also be the hook function. TODO WRITE THIS!
+* abbreviations
+  * 
+
+Optional arguments: notes, size, skill-level, custom (this allows you to create a custom section).
+* For notes, size, and skill-level, just pass in the content.
+  * `notes: "Use a stitch marker to mark the beginning of each round.",`
+* custom
+  * Must pass in a header string and content string.
+  * `custom: {header: "Contact Info", text: "gklein@g.hmc.edu",},`
 
 ## Pattern Section
 
