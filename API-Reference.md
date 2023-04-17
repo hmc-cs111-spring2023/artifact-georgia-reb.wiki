@@ -94,3 +94,17 @@ Optional arguments:
   * `image: "assemble_body.png",`
 
 # Global Rules
+All global rules are optional.
+* page_numbers
+  * Pass in a page number style.
+  * Allowed styles include:
+    * "arabic": use Arabic numerals (1, 2, 3, ...)
+    * "alph": use lowercase letters (a, b, c, ...)
+    * "Alph": use uppercase letters (A, B, C, ...)
+    * "roman": use lowercase roman numerals (i, ii, iii, ...)
+    * "Roman": use uppercase roman numerals (I, II, III, ...)
+  * `page_numbers: "arabic",`
+* text_color
+  * Pass in a color for the text to be colored to.
+  * Allowed colors are "red", "green", "blue", "cyan", "magenta", "yellow", "black", "gray", "white", "darkgray", "lightgray", "brown", "lime", "olive", "orange", "pink", "purple", "teal", "violet".
+  * `text_color: "darkgray",`
