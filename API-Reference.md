@@ -62,7 +62,7 @@ Optional arguments: notes, size, skill-level, and custom (this allows you to cre
 
 ## Pattern Section
 
-Required arguments:
+Required arguments: There must be at least one heading and list in a pattern section.
 * heading
   * Pass in a string containing the heading for a section.
   * `heading: "Body",`
@@ -71,6 +71,7 @@ Required arguments:
   * To repeat an instruction for multiple lines, use the items argument, passing in the number of times the instruction should be repeated, and the text for the instruction.
   * `list: {text: "Make 6 sc into a magic ring.", text: "Increase in each st around.", items: {lines: 3, text: "sc in each st around."},},`
 
+Optional arguments:
 * image
   * Pass in a string containing the path to the image.
   * The image can be a pdf, png, or jpg. TODO: check [this](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics) to confirm the truth
