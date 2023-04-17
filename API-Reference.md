@@ -69,7 +69,7 @@ Required arguments: There must be at least one heading and list in a pattern sec
 * list
   * Pass in each item of the list. The item can either be just text, or, in order to have an instruction repeat for multiple lines, the item can contain both the number of times the instruction should be repeated and the instruction as text.
   * To repeat an instruction for multiple lines, use the items argument, passing in the number of times the instruction should be repeated, and the text for the instruction.
-  * `list: {text: "Make 6 sc into a magic ring.", text: "Increase in each st around.", items: {lines: 3, text: "sc in each st around."},},`
+  * `list: {text: "Make 6 sc into a magic ring.", text: "Increase in each st around.", items: {lines: 3, text: "sc in each st around.",},},`
 
 Optional arguments:
 * image
