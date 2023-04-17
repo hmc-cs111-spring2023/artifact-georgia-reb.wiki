@@ -21,7 +21,7 @@ Example:
 Required arguments:
 * title
   * Pass in a string containing the title.
-  * `title: "Crochet Pattern Title"`
+  * `title: "Crochet Pattern Title",`
 * author
   * Pass in a string containing the author name.
   * `author: "Georgia Klein",`
@@ -39,29 +39,57 @@ Optional arguments:
   * `hyperlink: {text: "Creating a hyperlink here.", link: "https://www.google.com/",},`
 * space
   * Pass in a number (integer of float) containing the amount of centimeters of vertical white space to be created in the document.
-  * `space: 1`
+  * `space: 1,`
 * copyright
   * TBD
 
 ## Project Details
 
-Required arguments: materials, abbreviations
+Required arguments:
 * materials
   * Must pass in a string containing the yarn information and crochet hook information. Optionally can include additional materials.
   * `materials: {yarn: "Two balls of chunky yarn that are the same color.", hook: "5mm hook", other: "Polyester fiberfill, safety eyes."},`
   * The hook parameter can also be the hook function. TODO WRITE THIS!
 * abbreviations
-  * 
+  * TODO
 
-Optional arguments: notes, size, skill-level, custom (this allows you to create a custom section).
+Optional arguments: notes, size, skill-level, and custom (this allows you to create a custom section).
 * For notes, size, and skill-level, just pass in the content.
   * `notes: "Use a stitch marker to mark the beginning of each round.",`
 * custom
   * Must pass in a header string and content string.
-  * `custom: {header: "Contact Info", text: "gklein@g.hmc.edu",},`
+  * `custom: {heading: "Contact Info", text: "gklein@g.hmc.edu",},`
 
 ## Pattern Section
 
+Required arguments:
+* heading
+  * Pass in a string containing the heading for a section.
+  * `heading: "Body",`
+* list
+  * Pass in each item of the list. The item can either be just text, or, in order to have an instruction repeat for multiple lines, the item can contain both the number of times the instruction should be repeated and the instruction as text.
+  * To repeat an instruction for multiple lines, use the items argument, passing in the number of times the instruction should be repeated, and the text for the instruction.
+  * `list: {text: "Make 6 sc into a magic ring.", text: "Increase in each st around.", items: {lines: 3, text: "sc in each st around."},},`
+
+* image
+  * Pass in a string containing the path to the image.
+  * The image can be a pdf, png, or jpg. TODO: check [this](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics) to confirm the truth
+  * `image: "assemble_body.png",`
+
 ## Assembly
+
+Required arguments: There must be at least one heading and list in an assembly section.
+* heading
+  * Pass in a string containing the heading for a section.
+  * `heading: "Body",`
+* list
+  * Pass in each item in the list as text.
+  * `list: {text: "Attach the hands to the arms.", text: "Attach the arms to the body.", text: "Attach the legs to the body.",},`
+
+Optional arguments:
+* image
+  * Pass in a string containing the path to the image.
+  * The image can be a pdf, png, or jpg. TODO: check [this](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics) to confirm the truth
+  * `image: "assemble_body.png",`
 
 # Global Rules
