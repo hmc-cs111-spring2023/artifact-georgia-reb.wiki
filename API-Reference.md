@@ -48,8 +48,9 @@ Optional arguments:
 Required arguments:
 * materials
   * Must pass in a string containing the yarn information and crochet hook information. Optionally can include additional materials.
-  * `materials: {yarn: "Two balls of chunky yarn that are the same color.", hook: "5mm hook", other: "Polyester fiberfill, safety eyes."},`
-  * The hook parameter can also be the hook function. TODO WRITE THIS!
+  * `materials: {yarn: "Two balls of chunky yarn that are the same color.", hook: "5mm hook", other: "Polyester fiberfill, safety eyes.",},`
+  * The hook parameter can also be the hook function, taking in the U.S. size range letter and producing a string containing the letter and the mm size it corresponds to. The size ranges come from the [Craft Yarn Council website](https://www.craftyarncouncil.com/standards/hooks-and-needles) and includes the letters B, C, D, E, F, G, H, I, J, K, L, M, N, P, Q, S, T, U, and X.
+  * `materials: {hook: hook("D", ),},`
 * abbreviations
   * The abbreviations can be custom written or loaded through the populate_abbreviations function.
   * For each custom abbreviation, you pass in the abbreviation as the term, and the definition as the text.
