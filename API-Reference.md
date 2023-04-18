@@ -99,6 +99,21 @@ Optional arguments:
 
 # Global Rules
 All global rules are optional.
+
+For the color arguments, the allowed colors are "red", "green", "blue", "cyan", "magenta", "yellow", "black", "gray", "white", "darkgray", "lightgray", "brown", "lime", "olive", "orange", "pink", "purple", "teal", "violet".
+
+* page_color
+  * Pass in a color for the page background to be colored to.
+  * `page_color: "lightgray",`
+* text_color
+  * Pass in a color for the text to be colored to.
+  * `text_color: "brown",`
+* headers_color
+  * Pass in a color for the heading texts to be colored to.
+  * `headers_color: "magenta",`
+* text_size
+  * Pass in a text size schema, the options are small, medium and large.
+  * `text_size: "large",`
 * page_numbers
   * Pass in a page number style.
   * Allowed styles include:
@@ -108,7 +123,4 @@ All global rules are optional.
     * "roman": use lowercase roman numerals (i, ii, iii, ...)
     * "Roman": use uppercase roman numerals (I, II, III, ...)
   * `page_numbers: "arabic",`
-* text_color
-  * Pass in a color for the text to be colored to.
-  * Allowed colors are "red", "green", "blue", "cyan", "magenta", "yellow", "black", "gray", "white", "darkgray", "lightgray", "brown", "lime", "olive", "orange", "pink", "purple", "teal", "violet".
-  * `text_color: "darkgray",`
+  * Note that the page number rules will not be impacted by the coloring and size rules, they have a default size and are always black.
