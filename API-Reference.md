@@ -1,10 +1,18 @@
-This page will be an explanation of all the different commands.
+# Overall Syntax
 
-# Order of Instructions
+The instructions must be run such that all imports and pattern sections come before the global rules.
 
-The instructions must be run such that all imports and pattern sections come before the global rules. (TODO maybe change this so global rules come first?)
+All values will be printed in the order in which they are defined. This applies to both sections,
+like imports, pattern sections and global rules, as well the order of arguments within each
+section, like title, text, image, space, and so on.
+
+There must be a `,` written after each argument inside a section.
 
 The imports and pattern sections will be printed in the order in which they are defined.
+
+Comments can be included using `#`.
+
+An example program can be found [here](https://github.com/hmc-cs111-spring2023/artifact-georgia-reb/blob/main/test.cromd).
 
 # Import
 
