@@ -31,9 +31,9 @@ Optional arguments:
   * Pass in a string containing the subtitle.
   * `subtitle: "Crochet Pattern Subtitle",`
 * image
-  * Pass in a string containing the path to the image.
+  * Pass in a string containing the path to the image and the size of the image. The size of the image is a number <= 1 that represents what % of the text width the width of the image will be.
   * The image can be a pdf, png, or jpg. TODO: check [this](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics) to confirm the truth
-  * `image: "pattern_result_image.png",`
+  * `image: {path: "pattern_result_image.png", size: 0.7,},`
 * hyperlink
   * Pass in a string containing the text for the hyperlink and a string containing the link.
   * `hyperlink: {text: "Creating a hyperlink here.", link: "https://www.google.com/",},`
