@@ -50,8 +50,11 @@ Required arguments:
   * Must pass in a string containing the yarn information and crochet hook information. Optionally can include additional materials.
   * `materials: {yarn: "Two balls of chunky yarn that are the same color.", hook: "5mm hook", other: "Polyester fiberfill, safety eyes."},`
   * The hook parameter can also be the hook function. TODO WRITE THIS!
-* abbreviations
-  * TODO
+* abbreviation
+  * For each abbreviation, you pass in the abbreviation as the term, and the definition.
+  * `abbreviation: {term: "sc", sc: "single crochet stitch",}`
+  * The alternative is to run the populate_abbreviations() function passing in all relevant abbreviations. The function will automatically format and write the abbreviation definitions for you. Abbreviations come from the [Craft Yarn Council website](https://www.craftyarncouncil.com/standards/crochet-abbreviations). Abbreviations for some common steps will include links to videos about how to implement the step.
+  * `abbreviation: populate_abbreviations("sc", "dc", "ch", "inc",),`
 
 Optional arguments: notes, size, skill-level, and custom (this allows you to create a custom section).
 * For notes, size, and skill-level, just pass in the content.
