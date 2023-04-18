@@ -10,8 +10,6 @@ The imports and pattern sections will be printed in the order in which they are 
 
 Given the path to a `.cromd` file, it imports the contents from that file to be included in the printing of the current file.
 
-Example:
-
 `import: "TitlePage.cromd"`
 
 # Pattern Sections
@@ -32,7 +30,7 @@ Optional arguments:
   * `subtitle: "Crochet Pattern Subtitle",`
 * image
   * Pass in a string containing the path to the image and the size of the image. The size of the image is a number <= 1 that represents what % of the text width the width of the image will be.
-  * The image can be a pdf, png, or jpg. TODO: check [this](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics) to confirm the truth
+  * The image can be a pdf, png, or jpg.
   * `image: {path: "pattern_result_image.png", size: 0.7,},`
 * hyperlink
   * Pass in a string containing the text for the hyperlink and a string containing the link.
@@ -40,8 +38,9 @@ Optional arguments:
 * space
   * Pass in a number (integer of float) containing the amount of centimeters of vertical white space to be created in the document.
   * `space: 1,`
-* copyright
-  * TBD
+* text
+  * Pass in text to be written on a new line.
+  * `text: "Copyright 2023 of Project Creator.",`
 
 ## Project Details
 
@@ -57,12 +56,16 @@ Required arguments:
   * For the populate_abbreviations() you must pass in all relevant abbreviations. The function will automatically format and write the abbreviation definitions for you. Abbreviations come from the [Craft Yarn Council website](https://www.craftyarncouncil.com/standards/crochet-abbreviations). Abbreviations for some common steps will include links to videos about how to implement the step (TODO add this to my definitions!).
   * `abbreviations: {custom: {term: "sc", text: "single crochet stitch",}, load: populate_abbreviations("dc", "ch", "inc",),"`
 
-Optional arguments: notes, size, skill-level, and custom (this allows you to create a custom section).
+Optional arguments: notes, size, skill-level, custom (this allows you to create a custom section) and image.
 * For notes, size, and skill-level, just pass in the content.
   * `notes: "Use a stitch marker to mark the beginning of each round.",`
 * custom
   * Must pass in a header string and content string.
   * `custom: {heading: "Contact Info", text: "gklein@g.hmc.edu",},`
+* image
+  * Pass in a string containing the path to the image and the size of the image. The size of the image is a number <= 1 that represents what % of the text width the width of the image will be.
+  * The image can be a pdf, png, or jpg.
+  * `image: {path: "pattern_result_image.png", size: 0.7,},`
 
 ## Pattern Section
 
@@ -73,13 +76,20 @@ Required arguments: There must be at least one heading and list in a pattern sec
 * list
   * Pass in each item of the list. The item can either be just text, or, in order to have an instruction repeat for multiple lines, the item can contain both the number of times the instruction should be repeated and the instruction as text.
   * To repeat an instruction for multiple lines, use the items argument, passing in the number of times the instruction should be repeated, and the text for the instruction.
+  * Each list starts at 1.
   * `list: {text: "Make 6 sc into a magic ring.", text: "Increase in each st around.", items: {lines: 3, text: "sc in each st around.",},},`
 
 Optional arguments:
 * image
-  * Pass in a string containing the path to the image.
-  * The image can be a pdf, png, or jpg. TODO: check [this](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics) to confirm the truth
-  * `image: "assemble_body.png",`
+  * Pass in a string containing the path to the image and the size of the image. The size of the image is a number <= 1 that represents what % of the text width the width of the image will be.
+  * The image can be a pdf, png, or jpg.
+  * `image: {path: "pattern_result_image.png", size: 0.7,},`
+* space
+  * Pass in a number (integer of float) containing the amount of centimeters of vertical white space to be created in the document.
+  * `space: 1,`
+* text
+  * Pass in text to be written on a new line.
+  * `text: "The image above shows the completed arm.",`
 
 ## Assembly
 
@@ -93,9 +103,15 @@ Required arguments: There must be at least one heading and list in an assembly s
 
 Optional arguments:
 * image
-  * Pass in a string containing the path to the image.
-  * The image can be a pdf, png, or jpg. TODO: check [this](https://en.wikibooks.org/wiki/LaTeX/Importing_Graphics) to confirm the truth
-  * `image: "assemble_body.png",`
+  * Pass in a string containing the path to the image and the size of the image. The size of the image is a number <= 1 that represents what % of the text width the width of the image will be.
+  * The image can be a pdf, png, or jpg.
+  * `image: {path: "pattern_result_image.png", size: 0.7,},`
+* space
+  * Pass in a number (integer of float) containing the amount of centimeters of vertical white space to be created in the document.
+  * `space: 1,`
+* text
+  * Pass in text to be written on a new line.
+  * `text: "The image above shows the completed arm.",`
 
 # Global Rules
 All global rules are optional.
