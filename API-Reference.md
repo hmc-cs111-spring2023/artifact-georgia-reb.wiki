@@ -1,4 +1,4 @@
-# Overall Syntax
+# Crochet Markdown Syntax
 
 The instructions must be run such that all imports and pattern sections come before the global rules.
 
@@ -12,7 +12,14 @@ The imports and pattern sections will be printed in the order in which they are 
 
 Comments can be included using `#`.
 
-An example program can be found [here](https://github.com/hmc-cs111-spring2023/artifact-georgia-reb/blob/main/test.cromd).
+An example program can be found [here](https://github.com/hmc-cs111-spring2023/artifact-georgia-reb/blob/main/test.cromd),
+and a starter program can be found [here](https://github.com/hmc-cs111-spring2023/artifact-georgia-reb/blob/main/starter.cromd).
+
+# Running a Program
+
+Crochet markdown files end with `.cromd`.
+
+TODO: explain how to run a program.
 
 # Import
 
