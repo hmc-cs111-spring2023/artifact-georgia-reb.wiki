@@ -12,14 +12,23 @@ The imports and pattern sections will be printed in the order in which they are 
 
 Comments can be included using `#`.
 
-An example program can be found [here](https://github.com/hmc-cs111-spring2023/artifact-georgia-reb/blob/main/test.cromd),
+An example program can be found [here](https://github.com/hmc-cs111-spring2023/artifact-georgia-reb/tree/main/Example%20Programs),
 and a starter program can be found [here](https://github.com/hmc-cs111-spring2023/artifact-georgia-reb/blob/main/starter.cromd).
 
 # Running a Program
 
 Crochet markdown files end with `.cromd`.
 
-TODO: explain how to run a program.
+In order to run a program, clone the repository, and run the command:
+```
+python3 compiler.py filename.cromd
+```
+replacing `filename.cromd` with the name of your crochet markdown file.
+
+This command will produce and open a pdf output file for you.
+
+For this command to work, you must have the `compiler.py`, `parser.py`, `cromdDefinitions.py` and all
+of your `.cromd` file in the directory that you are in.
 
 # Import
 
