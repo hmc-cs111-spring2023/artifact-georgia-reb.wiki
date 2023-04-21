@@ -57,6 +57,29 @@ Optional arguments:
   * Pass in text to be written on a new line.
   * `text: "Copyright 2023 of Project Creator.",`
 
+Example program and output:
+```
+{  
+    type: title_page,
+    content: {
+        title: "Crochet Pattern Title",
+        subtitle: "This is an Example Crochet Pattern.",
+        space: 2,
+        author: "Georgia",
+        image: {
+            path: "picture_yarn.jpg",
+            size: 0.7,
+        },
+        hyperlink: {
+            text: "Image Souce: Brown Sheep Company",
+            link: "https://brownsheep.com/wp-content/uploads/2020/01/wildfoote.jpg",
+        },
+    },
+}
+```
+
+![](https://github.com/hmc-cs111-spring2023/project-georgia-reb/blob/main/title_page.png)
+
 ## Project Details
 
 Required arguments:
@@ -82,6 +105,36 @@ Optional arguments: notes, size, skill-level, custom (this allows you to create 
   * The image can be a pdf, png, or jpg.
   * `image: {path: "pattern_result_image.png", size: 0.7,},`
 
+Example program and output:
+```
+{
+    type: project_details,
+    content: {
+        materials: {
+            yarn: "Two balls of chunky yarn that are the same color.",
+            hook: hook("E",),
+            other: "Polyester fiberfill.",
+            other: "Saftey eyes.",
+        },
+        abbreviations: {
+            custom: {
+                term: "sc",
+                text: "single crochet stitch",
+            },
+            load: populate_abbreviations("dc", "ch", "inc",),
+        },
+        size: "Final product is 5in tall and 3in wide.",
+        skill-level: "Intermediate-advanced crochet skills.",
+        custom: {
+            heading: "Contact Information.",
+            text: "gklein@g.hmc.edu",
+        },
+    },
+}
+```
+
+![](https://github.com/hmc-cs111-spring2023/project-georgia-reb/blob/main/project_details.png)
+
 ## Pattern Section
 
 Required arguments: There must be at least one heading and list in a pattern section.
@@ -106,6 +159,26 @@ Optional arguments:
   * Pass in text to be written on a new line.
   * `text: "The image above shows the completed arm.",`
 
+Example program and output:
+```
+{
+    type: pattern_section,
+    content: {
+        heading: "Body",
+        list: {
+            text: "Make 6 sc into a magic ring.",
+            items: {
+                lines: 3,
+                text: "sc in each st around.",
+            },
+            text: "Increase in each st around.",
+        },
+    },
+}
+```
+
+![](https://github.com/hmc-cs111-spring2023/project-georgia-reb/blob/main/pattern_section.png)
+
 ## Assembly
 
 Required arguments: There must be at least one heading and list in an assembly section.
@@ -127,6 +200,23 @@ Optional arguments:
 * text
   * Pass in text to be written on a new line.
   * `text: "The image above shows the completed arm.",`
+
+Example program and output:
+```
+{
+    type: assembly,
+    content: {
+        heading: "Body",
+        list: {
+            text: "Attach the hands to the arms.",
+            text: "Attach the arms to the body.",
+            text: "Attach the legs to the body.",
+        },
+    },
+}
+```
+
+![](https://github.com/hmc-cs111-spring2023/project-georgia-reb/blob/main/assembly.png)
 
 # Global Rules
 All global rules are optional.
@@ -155,3 +245,16 @@ For the color arguments, the allowed colors are "red", "green", "blue", "cyan", 
     * "Roman": use uppercase roman numerals (I, II, III, ...)
   * `page_numbers: "arabic",`
   * Note that the page number rules will not be impacted by the coloring and size rules, they have a default size and are always black.
+
+Example program and output:
+```
+global_rules: {
+    page_color: "lightgray",
+    text_color: "olive",
+    headers_color: "magenta",
+    text_size: "large",
+    page_numbers: "arabic",
+}
+```
+
+![](https://github.com/hmc-cs111-spring2023/project-georgia-reb/blob/main/global_rules.png)
