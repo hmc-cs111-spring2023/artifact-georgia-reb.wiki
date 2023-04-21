@@ -1,3 +1,10 @@
-# Crochet Pattern Language (name to be made better) Documentation
+# Crochet Pattern Markdown Documentation
 
-This page will explain what this language is for, why you should use it, etc.
+Do you need a simple way to design a crochet pattern pdf? Use the crochet pattern
+markdown language to easily create a beautiful crochet pattern pdf.
+
+To get started with the language, head on over to the getting started wiki
+[page](https://github.com/hmc-cs111-spring2023/artifact-georgia-reb/wiki/Getting-Started).
+
+For additional information on the language, head on over to the documentation
+[page](https://github.com/hmc-cs111-spring2023/artifact-georgia-reb/wiki/API-Reference).
