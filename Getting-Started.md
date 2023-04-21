@@ -12,7 +12,7 @@ replacing filename.cromd with the name of your crochet markdown file.
 
 This command will produce and open a pdf output file for you.
 
-For this command to work, you must have the compiler.py, parser.py, cromdDefinitions.py and all of your .cromd file in the directory that you are in.
+For this command to work, you must have the `compiler.py`, `parser.py`, `cromdDefinitions.py` and all of your `.cromd` files in the directory that you are in.
 
 # Title Page
 
