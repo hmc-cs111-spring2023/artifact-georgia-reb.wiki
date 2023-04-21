@@ -4,7 +4,15 @@ This page explains how to write a simple crochet markdown program.
 
 Begin by opening a new file with the extension `.cromd`.
 
-TODO: add instructions on how to run the program!
+In order to run your program, clone the repository, and run the command:
+```
+python3 compiler.py filename.cromd
+```
+replacing filename.cromd with the name of your crochet markdown file.
+
+This command will produce and open a pdf output file for you.
+
+For this command to work, you must have the compiler.py, parser.py, cromdDefinitions.py and all of your .cromd file in the directory that you are in.
 
 # Title Page
 
