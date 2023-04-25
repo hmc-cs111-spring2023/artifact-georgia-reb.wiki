@@ -103,7 +103,7 @@ Required arguments:
 * abbreviations
   * The abbreviations can be custom written or loaded through the populate_abbreviations function.
   * For each custom abbreviation, you pass in the abbreviation as the term, and the definition as the text.
-  * For the populate_abbreviations() you must pass in all relevant abbreviations. The function will automatically format and write the abbreviation definitions for you. Abbreviations come from the [Craft Yarn Council website](https://www.craftyarncouncil.com/standards/crochet-abbreviations). Abbreviations for some common steps will include links to videos about how to implement the step (TODO add this to my definitions!).
+  * For the populate_abbreviations() you must pass in all relevant abbreviations. The function will automatically format and write the abbreviation definitions for you. Abbreviations come from the [Craft Yarn Council website](https://www.craftyarncouncil.com/standards/crochet-abbreviations).
   * `abbreviations: {custom: {term: "sc", text: "single crochet stitch",}, load: populate_abbreviations("dc", "ch", "inc",),"`
 
 Optional arguments: notes, size, skill-level, custom (this allows you to create a custom section) and image.
