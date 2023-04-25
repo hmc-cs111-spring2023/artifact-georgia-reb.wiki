@@ -17,6 +17,9 @@ and a starter program can be found [here](https://github.com/hmc-cs111-spring202
 
 # Running a Program
 
+Before running a crochet markdown language, you must have downloaded
+python version 3.10+ and the libraries funcparserlib, typing, sys and os.
+
 Crochet markdown files end with `.cromd`.
 
 In order to run a program, clone the repository, and run the command:
