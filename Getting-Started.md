@@ -2,7 +2,10 @@ This page explains how to write a simple crochet markdown program.
 
 # Starting
 
-Begin by opening a new file with the extension `.cromd`.
+Before running a crochet markdown language, you must have downloaded
+python version 3.10+ and the libraries funcparserlib, typing, sys and os.
+
+Then, begin by opening a new file with the extension `.cromd`.
 
 In order to run your program, clone the repository, and run the command:
 ```
