@@ -1,4 +1,4 @@
-# Crochet Pattern Markdown Documentation
+# Create Crochet Pattern Documentation
 
 Do you need a simple way to design a crochet pattern pdf? Use the crochet pattern
 markdown language to easily create a beautiful crochet pattern pdf.
